@@ -3031,5 +3031,33 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-11-27"
+  },
+  {
+    "ticker": "128540",
+    "name": "에코캡",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-11-30"
+  },
+  {
+    "ticker": "036620",
+    "name": "감성코퍼레이션",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-11-30"
+  },
+  {
+    "ticker": "043150",
+    "name": "바텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-11-30"
+  },
+  {
+    "ticker": "029780",
+    "name": "삼성카드",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-11-30"
   }
 ]
