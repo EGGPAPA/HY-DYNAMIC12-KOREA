@@ -3,11 +3,11 @@
   "interval_minutes": 15,
   "items": [],
   "history": {},
-  "status": "error",
-  "error": "선정자료 갱신 대기 · 자료 2026-11-30 / 최근 확정 거래일 2026-12-01",
+  "status": "outside_session",
+  "error": "",
   "configuration_checked_at": "2026-10-24T03:06:02.891Z",
   "configuration_check_source": "GitHub Actions credential presence check, PR #120",
   "version": "kis_ab_v2",
-  "last_attempt_at": "2026-12-02T11:03:01.011941+09:00",
+  "last_attempt_at": "2026-12-03T06:24:35.351658+09:00",
   "notification_error": ""
 }
