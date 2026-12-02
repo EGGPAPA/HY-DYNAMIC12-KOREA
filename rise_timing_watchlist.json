@@ -3059,5 +3059,40 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-11-30"
+  },
+  {
+    "ticker": "055490",
+    "name": "테이팩스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-01"
+  },
+  {
+    "ticker": "174900",
+    "name": "앱클론",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-01"
+  },
+  {
+    "ticker": "396300",
+    "name": "HT로보틱스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-01"
+  },
+  {
+    "ticker": "140410",
+    "name": "메지온",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-01"
+  },
+  {
+    "ticker": "114840",
+    "name": "아이패밀리에스씨",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-01"
   }
 ]
