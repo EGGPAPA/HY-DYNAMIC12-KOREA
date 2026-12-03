@@ -3094,5 +3094,33 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-01"
+  },
+  {
+    "ticker": "163280",
+    "name": "에어레인",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-03"
+  },
+  {
+    "ticker": "035720",
+    "name": "카카오",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-03"
+  },
+  {
+    "ticker": "095570",
+    "name": "AJ네트웍스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-03"
+  },
+  {
+    "ticker": "030190",
+    "name": "NICE평가정보",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-03"
   }
 ]
