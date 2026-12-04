@@ -3122,5 +3122,12 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-03"
+  },
+  {
+    "ticker": "008770",
+    "name": "호텔신라",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-04"
   }
 ]
