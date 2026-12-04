@@ -1023,114 +1023,13 @@
       "watch_status": "조건 약화"
     }
   ],
-  "history": {
-    "098460": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "158430": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "403870": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "077360": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "272210": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "011790": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "059090": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "067630": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "011930": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "071090": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "039030": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "001120": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "089030": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "089010": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "128820": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "450080": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "112290": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "084370": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "102710": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    },
-    "011200": {
-      "day": "2026-12-04",
-      "count": 0,
-      "at": null
-    }
-  },
-  "status": "ok",
+  "history": {},
+  "status": "outside_session",
   "error": "",
   "configuration_checked_at": "2026-10-24T03:06:02.891Z",
   "configuration_check_source": "GitHub Actions credential presence check, PR #120",
   "version": "kis_ab_v2",
-  "last_attempt_at": "2026-12-04T09:57:09.635736+09:00",
+  "last_attempt_at": "2026-12-04T22:32:31.644217+09:00",
   "notification_error": "",
   "selection_asof": "2026-12-03",
   "target_count": 20,
