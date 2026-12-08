@@ -1029,7 +1029,7 @@
   "configuration_checked_at": "2026-10-24T03:06:02.891Z",
   "configuration_check_source": "GitHub Actions credential presence check, PR #120",
   "version": "kis_ab_v2",
-  "last_attempt_at": "2026-12-08T19:49:14.508256+09:00",
+  "last_attempt_at": "2026-12-09T03:05:47.778951+09:00",
   "notification_error": "",
   "selection_asof": "2026-12-03",
   "target_count": 20,
