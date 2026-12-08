@@ -3129,5 +3129,26 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-04"
+  },
+  {
+    "ticker": "011210",
+    "name": "현대위아",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-08"
+  },
+  {
+    "ticker": "029480",
+    "name": "광무",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-08"
+  },
+  {
+    "ticker": "122990",
+    "name": "와이솔",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-08"
   }
 ]
