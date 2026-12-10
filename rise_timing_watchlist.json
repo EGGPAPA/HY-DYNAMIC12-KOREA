@@ -3150,5 +3150,19 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-08"
+  },
+  {
+    "ticker": "009470",
+    "name": "삼화전기",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-09"
+  },
+  {
+    "ticker": "012330",
+    "name": "현대모비스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-09"
   }
 ]
