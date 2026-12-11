@@ -3164,5 +3164,40 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-09"
+  },
+  {
+    "ticker": "159010",
+    "name": "아스플로",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-10"
+  },
+  {
+    "ticker": "032580",
+    "name": "피델릭스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-10"
+  },
+  {
+    "ticker": "007070",
+    "name": "GS리테일",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-10"
+  },
+  {
+    "ticker": "214320",
+    "name": "이노션",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-10"
+  },
+  {
+    "ticker": "214420",
+    "name": "토니모리",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-10"
   }
 ]
