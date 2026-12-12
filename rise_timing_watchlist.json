@@ -3199,5 +3199,33 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-10"
+  },
+  {
+    "ticker": "406820",
+    "name": "뷰티스킨",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-11"
+  },
+  {
+    "ticker": "085660",
+    "name": "차바이오텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-11"
+  },
+  {
+    "ticker": "006220",
+    "name": "제주은행",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-11"
+  },
+  {
+    "ticker": "493280",
+    "name": "아이엠바이오로직스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-11"
   }
 ]
