@@ -3227,5 +3227,12 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-11"
+  },
+  {
+    "ticker": "270660",
+    "name": "에브리봇",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-14"
   }
 ]
