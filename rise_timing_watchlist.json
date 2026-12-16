@@ -3269,5 +3269,68 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-15"
+  },
+  {
+    "ticker": "006120",
+    "name": "SK디스커버리",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "032830",
+    "name": "삼성생명",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "278470",
+    "name": "에이피알",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "104480",
+    "name": "티케이케미칼",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "005940",
+    "name": "NH투자증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "237880",
+    "name": "클리오",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "439260",
+    "name": "대한조선",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "389470",
+    "name": "인벤티지랩",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "001200",
+    "name": "유진투자증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-16"
   }
 ]
