@@ -3234,5 +3234,40 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-14"
+  },
+  {
+    "ticker": "003350",
+    "name": "한국화장품제조",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-15"
+  },
+  {
+    "ticker": "083450",
+    "name": "GST",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-15"
+  },
+  {
+    "ticker": "356860",
+    "name": "티엘비",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-15"
+  },
+  {
+    "ticker": "001060",
+    "name": "JW중외제약",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-15"
+  },
+  {
+    "ticker": "031330",
+    "name": "에스에이엠티",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-15"
   }
 ]
