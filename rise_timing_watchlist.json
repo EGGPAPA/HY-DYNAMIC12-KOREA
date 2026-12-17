@@ -3332,5 +3332,75 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-16"
+  },
+  {
+    "ticker": "005810",
+    "name": "풍산홀딩스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "389650",
+    "name": "넥스트바이오메디컬",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "088130",
+    "name": "동아엘텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "007810",
+    "name": "코리아써키트",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "263810",
+    "name": "상신전자",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "002020",
+    "name": "코오롱",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "003470",
+    "name": "유안타증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "051900",
+    "name": "LG생활건강",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "016360",
+    "name": "삼성증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "237690",
+    "name": "에스티팜",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-17"
   }
 ]
