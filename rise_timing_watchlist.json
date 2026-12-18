@@ -3402,5 +3402,61 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-17"
+  },
+  {
+    "ticker": "084850",
+    "name": "아이티엠반도체",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "038500",
+    "name": "삼표시멘트",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "032790",
+    "name": "엠젠솔루션",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "012630",
+    "name": "HDC",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "006360",
+    "name": "GS건설",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "009520",
+    "name": "포스코엠텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "001720",
+    "name": "신영증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "013030",
+    "name": "하이록코리아",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-18"
   }
 ]
