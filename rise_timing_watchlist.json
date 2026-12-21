@@ -3458,5 +3458,75 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-18"
+  },
+  {
+    "ticker": "257720",
+    "name": "실리콘투",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "000210",
+    "name": "DL",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "064550",
+    "name": "바이오니아",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "001740",
+    "name": "SK네트웍스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "049630",
+    "name": "재영솔루텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "323280",
+    "name": "태성",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "377300",
+    "name": "카카오페이",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "006660",
+    "name": "삼성공조",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "006800",
+    "name": "미래에셋증권",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "005180",
+    "name": "빙그레",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-21"
   }
 ]
