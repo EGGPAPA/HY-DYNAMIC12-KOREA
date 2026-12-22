@@ -3528,5 +3528,75 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-21"
+  },
+  {
+    "ticker": "089850",
+    "name": "유비벨록스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "032940",
+    "name": "원익",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "452430",
+    "name": "사피엔반도체",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "124500",
+    "name": "아이티센글로벌",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "002990",
+    "name": "금호건설",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "298020",
+    "name": "효성티앤씨",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "141080",
+    "name": "리가켐바이오",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "290740",
+    "name": "액트로",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "459510",
+    "name": "나우로보틱스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "242040",
+    "name": "나무AX",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-22"
   }
 ]
