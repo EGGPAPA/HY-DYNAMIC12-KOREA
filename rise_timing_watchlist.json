@@ -3598,5 +3598,75 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-22"
+  },
+  {
+    "ticker": "024840",
+    "name": "KBI메탈",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "493330",
+    "name": "지에프아이",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "041830",
+    "name": "인바디",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "347850",
+    "name": "디앤디파마텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "046940",
+    "name": "우원개발",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "100840",
+    "name": "SNT에너지",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "030960",
+    "name": "양지사",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "017510",
+    "name": "세명전기",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "399720",
+    "name": "가온칩스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "103590",
+    "name": "일진전기",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-23"
   }
 ]
