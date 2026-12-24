@@ -3668,5 +3668,75 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-23"
+  },
+  {
+    "ticker": "274090",
+    "name": "켄코아에어로스페이스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "033500",
+    "name": "동성화인텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "047810",
+    "name": "한국항공우주",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "011500",
+    "name": "한농화성",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "053080",
+    "name": "케이엔솔",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "071050",
+    "name": "한국금융지주",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "100090",
+    "name": "SK오션플랜트",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "094820",
+    "name": "일진파워",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "064260",
+    "name": "다날",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "153890",
+    "name": "져스텍",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-24"
   }
 ]
