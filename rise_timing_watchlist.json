@@ -3738,5 +3738,75 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-24"
+  },
+  {
+    "ticker": "474650",
+    "name": "링크솔루션",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "195870",
+    "name": "해성디에스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "071970",
+    "name": "HD현대마린엔진",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "130660",
+    "name": "한전산업",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "082920",
+    "name": "비츠로셀",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "020150",
+    "name": "롯데에너지머티리얼즈",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "019170",
+    "name": "신풍제약",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "347860",
+    "name": "알체라",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "085670",
+    "name": "뉴프렉스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "402490",
+    "name": "그린리소스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-28"
   }
 ]
