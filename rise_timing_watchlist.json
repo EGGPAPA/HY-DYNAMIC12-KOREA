@@ -3808,5 +3808,75 @@
     "market": "KOSDAQ",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-28"
+  },
+  {
+    "ticker": "469610",
+    "name": "이노테크",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "147830",
+    "name": "제룡산업",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "143160",
+    "name": "아이디스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "079370",
+    "name": "제우스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "140670",
+    "name": "알에스오토메이션",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "424870",
+    "name": "이뮨온시아",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "267270",
+    "name": "HD건설기계",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "010060",
+    "name": "OCI홀딩스",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "419530",
+    "name": "SAMG엔터",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "005690",
+    "name": "파미셀",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-29"
   }
 ]
