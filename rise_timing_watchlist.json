@@ -3878,5 +3878,75 @@
     "market": "KOSPI",
     "source": "ma_convergence_daily",
     "added_asof": "2026-12-29"
+  },
+  {
+    "ticker": "086890",
+    "name": "이수앱지스",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "065500",
+    "name": "오리엔트정공",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "077970",
+    "name": "STX엔진",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "045390",
+    "name": "대아티아이",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "042660",
+    "name": "한화오션",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "110990",
+    "name": "디아이티",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "046970",
+    "name": "우리로",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "084010",
+    "name": "대한제강",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "055550",
+    "name": "신한지주",
+    "market": "KOSPI",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
+  },
+  {
+    "ticker": "382900",
+    "name": "범한퓨얼셀",
+    "market": "KOSDAQ",
+    "source": "ma_convergence_daily",
+    "added_asof": "2026-12-30"
   }
 ]
